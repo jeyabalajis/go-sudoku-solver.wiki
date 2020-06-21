@@ -9,7 +9,7 @@ This solver is all about __recursion__ and __concurrency__!
 5. The step 1 to 4 is repeated once again and so on and so forth
 
 Here's a common pattern for spawning multiple go routines:
-`
+```
 chanMyChannel := make(chan Channel)
 wg := new(sync.WaitGroup)
 // Spawn multiple threads
@@ -28,4 +28,4 @@ go func(wg *sync.WaitGroup, c chan Channel) {
 for r := range chanMyChannel{
  // reduce data
 }
-`
+```
